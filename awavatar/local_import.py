@@ -1,6 +1,6 @@
 """publish-local — put the owner's IMPORTED body on his own desk as a private awdesk avatar.
 
-    awavatar publish-local <import_dir>/<id>/body.vrm --id mara --roster D:/desk/characters
+    awavatar publish-local <import_dir>/<id>/body.vrm --id mara --roster D:/aitheros-ui/apps/desk/characters
     awavatar check-local <file.vrm>
 
 An imported body is the owner's own licensed content (Reallusion Character Creator 5 characters,
@@ -16,7 +16,7 @@ owner's LOCAL desk roster and stamps the character so nothing downstream uploads
   this command never attests on the owner's behalf;
 * the written ``character.json`` says ``local_only: true``, ``private: true``,
   ``distribution: "local-only"`` — awdesk's library sync and every upload path refuse it
-  (``.DEPLOYMENT/awdesk/electron/local-only.cjs``), and the VRM bytes carry the same mark.
+  (``aitheros-ui/apps/desk/electron/local-only.cjs``), and the VRM bytes carry the same mark.
 
 Nothing here talks to a network. stdlib only, Python 3.10.
 Exit 0 published / is local-only | 1 refused | 2 could not judge (unreadable input).
