@@ -21,6 +21,7 @@ Validate one character_spec.json and one character_pack/ against their schemas a
 - [awsprite](https://aitherium.github.io/awsprite/) — Hatch a companion that grows only from what you teach it, then take it home.
 - [awrun](https://aitherium.github.io/awrun/) — A priority-aware queue and dispatcher for agentic runs and ad-hoc CI builds. It also judges whether the runner pool is big enough for the queue it is draining, and can ask a host to grow it -- reserving capacity is zero-sum, so a saturated pool needs more of it, not a different share of it.
 - [awdesk](https://aitherium.github.io/awdesk/) — Aither World Desk -- the desktop body of AitherOS Online: tray, avatars, decision cards, the Living Desktop as an overlay.
+- [awexpress](https://aitherium.github.io/awexpress/) — One expression pack of stickers, emoji, captions and sounds, compiled for every app.
 
 ## Where it lives
 
